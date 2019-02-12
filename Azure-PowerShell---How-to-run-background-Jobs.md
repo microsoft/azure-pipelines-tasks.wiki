@@ -1,5 +1,5 @@
 
-Azure PowerShell sets the context in Process scope instead of user scope. This is to ensure that the context is not leaked outside of the current task.
+Azure PowerShell task sets the context in Process scope instead of user scope. This is to ensure that the context is not leaked outside the current task.
 
 Now, the context need to be explicitly passed for all background jobs.
 Follow the below step to pass context to background job:
