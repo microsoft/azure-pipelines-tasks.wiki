@@ -2,7 +2,7 @@
 
 ### In Progress / Nearly finished
 
-- [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ready to merge / Tested / Waiting for code owners to review
+- [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Checks are failing / Tested / Waiting for code owners to review
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ready to merge / Tested / waiting for code owners to review
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ready to merge / Tested / waiting for code owners to review
 - [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15700). - Requires testing / **Has conflicts** / Waiting for code owners to review
