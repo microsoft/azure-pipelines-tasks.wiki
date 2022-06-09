@@ -1,4 +1,4 @@
-# List of the tasks supporting NodeJS v6.x
+# Tasks supporting NodeJS v6.x
 
 ### In Progress / Nearly finished
 
