@@ -20,7 +20,11 @@
 
 ### Deprecated
 - [ ] AzureMonitorAlertsV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15701). - Required testing / Deprecated / Waiting for code owners to review
-- [ ] PyPIPublisherV0
+- [x] PyPIPublisherV0
+- [x] NuGetPublisherV0 
+- [x] NuGetV0
+- [x] XamarinTestCloudV1
+
 
 ### Not started
 - [ ] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250).
