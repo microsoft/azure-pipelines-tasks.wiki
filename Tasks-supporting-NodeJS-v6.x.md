@@ -5,7 +5,7 @@
 - [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - All checks passed / Needs manual testing / Assigned to @mpodriezov
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - All checks passed / Needs manual testing / Assigned to @mpodriezov
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - All checks passed / Needs manual testing / Assigned to @mpodriezov
-- [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15700). - Requires testing / **Has conflicts** / Waiting for code owners to review / Assigned to @mpodriezov
+- [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16478). - Requires testing / **Has conflicts** / Waiting for code owners to review / Assigned to @mpodriezov
 - [ ] ContainerStructureTestV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15968). - Ready to merge / Tested / waiting for code owners to review
 - [ ] DownloadGitHubNpmPackageV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019). - **Has conflicts** / Waiting for code owners to review
 - [ ] NpmAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15900). - Ready to merge / Tested / Waiting for code owners to review
