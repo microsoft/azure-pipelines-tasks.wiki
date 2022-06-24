@@ -2,10 +2,10 @@
 
 ### In Progress / Nearly finished
 
-- [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Waits for to Ondrej Merkun
-- [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Waits for to Ondrej Merkun
-- [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Waits for to Ondrej Merkun
-- [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16478). - Waits for to Ondrej Merkun
+- [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ondrej Merkun is testing (update 24.06)
+- [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ondrej Merkun is testing (update 24.06)
+- [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ondrej Merkun is testing (update 24.06)
+- [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16478). - v-achernikov@microsoft.com is testing (update 24.06)
 - [ ] ContainerStructureTestV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15968). - Ready to merge / Tested / waiting for code owners to review
 - [ ] DownloadGitHubNpmPackageV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019). - **Has conflicts** / Waiting for code owners to review
 - [ ] NpmAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15900). - Ready to merge / Tested / Waiting for code owners to review
