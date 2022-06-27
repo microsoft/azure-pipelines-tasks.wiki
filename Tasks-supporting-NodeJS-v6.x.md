@@ -7,7 +7,7 @@
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Ondrej Merkun is testing (update 24.06)
 - [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16478). - v-achernikov@microsoft.com is testing (update 24.06)
 - [ ] ContainerStructureTestV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15968). - Review and Testing needed, NO OWNERS (update 27.06)
-- [ ] DownloadGitHubNpmPackageV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019). - **Has conflicts** / Waiting for code owners to review
+- [ ] DownloadGitHubNpmPackageV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019). - Waiting for testing (update 27.06)
 - [ ] NpmAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15900). - Ready to merge / Tested / Waiting for code owners to review
 - [ ] NuGetInstallerV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15828). - **Has conflicts** / Was tested / Waiting for code owners to review
 - [ ] NuGetRestoreV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15855). - **Has conflicts** / Was tested / Waiting for code owners to review
