@@ -5,7 +5,7 @@
 - [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Lukas Cenovsky not tested, lack of resources  (update 13.07)
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
-- [ ] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16597). - Sergey Fedorov (v-sefed@microsoft.com) is working on it. PR is ready to merge, needs owners approve and testing. (update 15.07.2022)
+- [x] AppCenterTestV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16597). - Sergey Fedorov (v-sefed@microsoft.com) done (update 18.07.2022)
 - [ ] ContainerStructureTestV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15968). - Review+Testing, NO OWNERS (update 27.06)
 - [x] DownloadGitHubNpmPackageV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019).  DONE v-nmursapall@microsoft.com tested, merged (update 15.07)
 - [ ] NpmAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15900). - Reviewed, check if tested by phil.hodgson@microsoft.com (update 29.06)
