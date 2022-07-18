@@ -1,6 +1,6 @@
 # Tasks supporting NodeJS v6.x
 
-### In Progress / Nearly finished
+## In Progress / Nearly finished
 
 - [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Lukas Cenovsky not tested, lack of resources  (update 13.07)
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
@@ -18,22 +18,32 @@
 - [ ] TwineAuthenticateV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). - same as above
 - [ ] VsTestV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15798). - Tested / Requires review
 
-### Deprecated
+## Deprecated
+
+### List of tasks
+
 - [ ] AzureMonitorAlertsV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15701). - Required testing / Deprecated / Waiting for code owners to review
 - [x] PyPIPublisherV0
 - [x] NuGetPublisherV0 
 - [x] NuGetV0
 - [x] XamarinTestCloudV1
 
+### Deprecation status
 
-### Not started
+| Task               | `deprecated` property state in task.josn | Documentation (docs.microsoft.com)                                                                                                               |
+| ------------------ | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| PyPIPublisherV0    | Not set                                  | There is a deprecation warning  - [Page](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/package/pypi-publisher?view=azure-devops) |
+| XamarinTestCloudV1 | `true`                                   | There is a deprecation warning - [Page](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/test/xamarin-test-cloud?view=azure-devops)                 |
+| Nuget              | `true`                                   | [Documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/package/nuget?view=azure-devops) now leads to `NuGetCommand` task  |
+| NuGetPublisher     | `true`                                   | [Documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/package/nuget?view=azure-devops) now leads to `NuGetCommand` task  |
+| AzureMonitorAlerts | Not set                                  | There is no deprecation warning - [Page](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/deploy/azure-monitor-alerts?view=azure-devops)             |
+
+#### Notes
+**AzureMonitorAlerts** - Task friendly name set as `Azure Monitor alerts (Deprecated)` and have a message about [deprecation](https://github.com/microsoft/azure-pipelines-tasks/blob/84f27ef83b2853ff3419978b30be7d2bc26ec37b/Tasks/AzureMonitorAlertsV0/task.json#L139)
+
+## Not started
 - [ ] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250).
 - [ ] NuGetCommandV2 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/15186).
 - [ ] OpenPolicyAgentInstallerV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16259). 
 - [ ] PublishCodeCoverageResultsV2 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/15183).
 - [ ] VsTestPlatformToolInstallerV1 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16267).
-
-
-
-
-
