@@ -10,12 +10,12 @@
 - [x] DownloadGitHubNpmPackageV1 - ~~[PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16019).  DONE v-nmursapall@microsoft.com tested, merged (update 15.07)~~
 - [ ] NpmAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15900). - Reviewed, check if tested by phil.hodgson@microsoft.com (update 29.06)
 - [x] NuGetInstallerV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16495). DONE (update 26.07)
-- [ ] NuGetRestoreV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15855). - **Has conflicts** / Was tested / Waiting for code owners to review
-- [ ] NuGetToolInstallerV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15822). - **Has conflicts** / Was tested / Waiting for code owners to review
-- [ ] NuGetToolInstallerV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15824). - **Has conflicts** / Was tested / Waiting for code owners to review
+- [x] NuGetRestoreV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15855). DONE (update 03.08)
+- [x] NuGetToolInstallerV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15822). DONE (update 03.08)
+- [x] NuGetToolInstallerV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15824). DONE (update 03.08)
 - [ ] PublishTestResultsV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15907). - Ready to merge / Tested / Waits for @mmrazik review
-- [ ] TwineAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). -  **Has conflicts** / Was tested / Waiting for code owners to review
-- [ ] TwineAuthenticateV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). - same as above
+- [x] TwineAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). DONE (update 03.08)
+- [x] TwineAuthenticateV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). DONE (update 03.08)
 - [ ] VsTestV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15798). - Tested / Requires review
 
 ## Deprecated
