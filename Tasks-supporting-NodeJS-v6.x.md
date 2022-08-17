@@ -1,7 +1,7 @@
 # Tasks supporting NodeJS v6.x
 
 ## In Progress / Nearly finished
-
+- [ ] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250) [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16736)
 - [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Lukas Cenovsky not tested, lack of resources  (update 13.07) https://msmobilecenter.visualstudio.com/Mobile-Center/_workitems/edit/93920 (should be done 18-22 of Jul)
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
@@ -42,7 +42,6 @@
 **AzureMonitorAlerts** - Task friendly name set as `Azure Monitor alerts (Deprecated)` and have a message about [deprecation](https://github.com/microsoft/azure-pipelines-tasks/blob/84f27ef83b2853ff3419978b30be7d2bc26ec37b/Tasks/AzureMonitorAlertsV0/task.json#L139)
 
 ## Not started
-- [ ] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250).
 - [ ] NuGetCommandV2 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/15186).
 - [ ] OpenPolicyAgentInstallerV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16259). 
 - [ ] PublishCodeCoverageResultsV2 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/15183).
