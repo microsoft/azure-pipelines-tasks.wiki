@@ -1,7 +1,7 @@
 # Tasks supporting NodeJS v6.x
 
 ## In Progress / Nearly finished
-- [ ] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250) [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16736)
+- [x] DownloadGitHubReleaseV0 - [Ticket](https://github.com/microsoft/azure-pipelines-tasks/issues/16250) [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16736)
 - [ ] AppCenterDistributeV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - Lukas Cenovsky not tested, lack of resources  (update 13.07) https://msmobilecenter.visualstudio.com/Mobile-Center/_workitems/edit/93920 (should be done 18-22 of Jul)
 - [ ] AppCenterDistributeV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
 - [ ] AppCenterDistributeV3 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15643). - same as above (update 13.07)
