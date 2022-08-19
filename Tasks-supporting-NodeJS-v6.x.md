@@ -13,7 +13,7 @@
 - [x] NuGetRestoreV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15855). DONE (update 03.08)
 - [x] NuGetToolInstallerV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15822). DONE (update 03.08)
 - [x] NuGetToolInstallerV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15824). DONE (update 03.08)
-- [ ] PublishTestResultsV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15907). - Ready to merge / Tested / Waits for @mmrazik review
+- [ ] PublishTestResultsV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/16664). - Ready to merge / Tested / Waits for @mmrazik review
 - [x] TwineAuthenticateV0 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). DONE (update 03.08)
 - [x] TwineAuthenticateV1 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15924). DONE (update 03.08)
 - [ ] VsTestV2 - [PR](https://github.com/microsoft/azure-pipelines-tasks/pull/15798). - Tested / Requires review
