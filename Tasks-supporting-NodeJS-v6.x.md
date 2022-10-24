@@ -28,6 +28,7 @@
 - [x] NuGetPublisherV0 
 - [x] NuGetV0
 - [x] XamarinTestCloudV1
+- [ ] DeployVisualStudioTestAgentV2
 
 ### Deprecation status
 
@@ -38,7 +39,7 @@
 | Nuget              | `true`                                   | [Documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/package/nuget?view=azure-devops) now leads to `NuGetCommand` task  |
 | NuGetPublisher     | `true`                                   | [Documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/package/nuget?view=azure-devops) now leads to `NuGetCommand` task  |
 | AzureMonitorAlerts | Not set                                  | There is no deprecation warning - [Page](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/deploy/azure-monitor-alerts?view=azure-devops)             |
-
+| DeployVisualStudioTestAgentV2 | `true` | [First paragraph](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/test/visual-studio-test-agent-deployment?view=azure-devops)
 #### Notes
 **AzureMonitorAlerts** - Task friendly name set as `Azure Monitor alerts (Deprecated)` and have a message about [deprecation](https://github.com/microsoft/azure-pipelines-tasks/blob/84f27ef83b2853ff3419978b30be7d2bc26ec37b/Tasks/AzureMonitorAlertsV0/task.json#L139)
 
